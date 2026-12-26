@@ -1,5 +1,19 @@
 Package: com.dsh.cmcc-ledger
 Name: CMCCLedger
+Version: 1.0.1
+Architecture: iphoneos-arm64e
+Section: Tweaks
+Depends: firmware (>= 15.0)
+Installed-Size: 320
+Author: Ruizi
+Maintainer: Ruizi
+Filename: debs/com.dsh.cmcc-ledger_1.0.1_iphoneos-arm64e.deb
+Size: 51856
+SHA256: bec4a271298e1bc7cf8c73e17ac3796cc72ca4f46aaf5027163227f500b84962
+Description: 中国移动话费券/流量领取账本
+
+Package: com.dsh.cmcc-ledger
+Name: CMCCLedger
 Version: 1.0.0
 Architecture: iphoneos-arm64e
 Section: Tweaks
